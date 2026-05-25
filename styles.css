@@ -1,0 +1,51 @@
+
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100vh;
+}
+
+#game-container {
+    display: grid;
+    grid-template-columns: repeat(20, 1fr);
+    grid-template-rows: repeat(20, 1fr);
+    
+    height: 600px;
+    width: 600px;
+    border: 1px solid rgb(0, 0, 0);
+}
+
+.box {
+    box-sizing: border-box;
+    border: 0.5px solid rgb(190, 188, 188);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#score {
+    margin-bottom: 50px;
+}
+
+#restart-button {
+    padding: 10px;
+    background-color: blue;
+    height: 75px;
+    width: 200px;
+    font-size: 1.5em;
+    color: white;
+    font-weight: 900;
+}
+
+#restart-button:hover {
+    cursor: pointer;
+}
+
+#end-screen {
+    display: none;
+}
